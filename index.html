@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>YouTube Downloader</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+  <h1>YouTube Downloader</h1>
+
+  <input
+  type="text"
+  id="videoURL"
+  placeholder="Paste YouTube Video Link"
+  >
+<select id="quality">
+
+  <option value="360">360p</option>
+
+  <option value="720">720p</option>
+    <option value="1080">1080p</option>
+
+</select>
+
+  <button onclick="downloadVideo()">
+    Download Video
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Footer</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#111;
+  color:white;
+}
+
+/* Footer styling */
+.footer{
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 15px 10px;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Smooth animation */
+.footer-text{
+  display:inline-block;
+  font-size:16px;
+  animation: floatText 3s ease-in-out infinite;
+  color:#ffd700;
+  letter-spacing:1px;
+}
+
+@keyframes floatText{
+  0%   { transform: translateY(0px); opacity:0.7; }
+  50%  { transform: translateY(-6px); opacity:1; }
+  100% { transform: translateY(0px); opacity:0.7; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="footer">
+  <div class="footer-text">🙏 Made with Krishna ji 💛</div>
+</div>
+
+</body>
+</html>
+</html>
